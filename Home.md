@@ -1,0 +1,1 @@
+Bem vindo a nossa Wiki! Nem nós sabemos como usar direito :)
